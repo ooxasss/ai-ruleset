@@ -1,0 +1,18 @@
+# mosdns v5 示例：AI 域名集 + 转发到指定上游
+plugins:
+  - tag: ai_domains
+    type: domain_set
+    args:
+      files:
+        - ./domains.txt
+  - tag: forward_ai
+    type: forward
+    args:
+      upstreams:
+        - addr: "https://1.1.1.1/dns-query"  # 改成你的上游
+  - tag: main
+    type: sequence
+    args:
+      - matches: qname $ai_domains
+        exec: $forward_ai
+      - exec: accept

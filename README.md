@@ -2,8 +2,8 @@
 
 覆盖 OpenAI/ChatGPT、Claude、Gemini、Grok、Copilot、Perplexity、DeepSeek、通义、Kimi、豆包、Midjourney、Cursor 等主流 AI 服务的域名，一份规则集搞定 AI 分流与 DNS 转发。
 
-- 域名总数：**448**
-- 手动分类服务数：**138**
+- 域名总数：**450**
+- 手动分类服务数：**139**
 - 更新日期：2026-12-15
 
 ## 文件一览

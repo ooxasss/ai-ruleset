@@ -1,6 +1,6 @@
 {
-  "total": 448,
-  "services": 138,
+  "total": 450,
+  "services": 139,
   "upstream_sources": [
     "MetaCubeX/meta-rules-dat",
     "SukkaW/Surge",

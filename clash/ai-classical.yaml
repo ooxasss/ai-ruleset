@@ -144,6 +144,7 @@ payload:
   - DOMAIN-SUFFIX,coze.com
   - DOMAIN-SUFFIX,crewai.com
   - DOMAIN-SUFFIX,crixet.com
+  - DOMAIN-SUFFIX,cue.im
   - DOMAIN-SUFFIX,cursor-cdn.com
   - DOMAIN-SUFFIX,cursor.com
   - DOMAIN-SUFFIX,cursor.sh
@@ -270,6 +271,7 @@ payload:
   - DOMAIN-SUFFIX,magnific.com
   - DOMAIN-SUFFIX,makersuite.google.com
   - DOMAIN-SUFFIX,manus.ai
+  - DOMAIN-SUFFIX,manus.computer
   - DOMAIN-SUFFIX,manus.im
   - DOMAIN-SUFFIX,manuscdn.com
   - DOMAIN-SUFFIX,marscode.com

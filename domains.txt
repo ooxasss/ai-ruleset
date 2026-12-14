@@ -141,6 +141,7 @@ coze.cn
 coze.com
 crewai.com
 crixet.com
+cue.im
 cursor-cdn.com
 cursor.com
 cursor.sh
@@ -267,6 +268,7 @@ magnific.ai
 magnific.com
 makersuite.google.com
 manus.ai
+manus.computer
 manus.im
 manuscdn.com
 marscode.com
